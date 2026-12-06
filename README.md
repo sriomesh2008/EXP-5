@@ -75,43 +75,22 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="562" height="293" alt="WhatsApp Image 2026-12-06 at 11 32 59 AM" src="https://github.com/user-attachments/assets/d5c7cd3f-0225-43b6-ad9d-657f1bee38d9" />
 
-**Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="916" height="447" alt="WhatsApp Image 2026-12-06 at 11 34 36 AM" src="https://github.com/user-attachments/assets/b9e43eb1-5ff4-4cec-a75e-45384f251e89" />
 
-**Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line regulation 
+| <img width="1210" height="536" alt="WhatsApp Image 2026-12-06 at 11 47 51 AM (1)" src="https://github.com/user-attachments/assets/7488a212-a569-40a4-83c3-67df43f0d82b" />
 
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
-
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+### B. Load regulation 
+<img width="1236" height="556" alt="WhatsApp Image 2026-12-06 at 11 44 37 AM" src="https://github.com/user-attachments/assets/dcc65922-9474-4b1b-a9ad-9701bfaea46f" />
 
 ## FORMULAE
 
@@ -125,15 +104,12 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+<img width="1210" height="582" alt="WhatsApp Image 2026-12-06 at 11 47 52 AM" src="https://github.com/user-attachments/assets/936771aa-70cd-49c5-9639-bc6e017c5737" />
 
-**Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
+<img width="1236" height="664" alt="WhatsApp Image 2026-12-06 at 11 49 32 AM" src="https://github.com/user-attachments/assets/35e788f7-1f03-440b-a8a6-4ad228a53f3a" />
 
-*[ Paste / draw the load regulation graph here ]*
-
-**Figure 6:** Load regulation characteristics
 
 ## RESULT
 
